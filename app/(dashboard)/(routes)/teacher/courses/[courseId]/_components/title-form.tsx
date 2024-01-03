@@ -86,10 +86,10 @@ export const TitleForm = ({ initialData, courseId }: TitleFormProps) => {
                 <FormItem>
                   <FormControl>
                     <Input
+                      {...field}
                       disabled={isSubmitting}
                       aria-disabled={isSubmitting}
                       placeholder="e.g. 'Advanced web development'"
-                      {...field}
                     />
                   </FormControl>
 
