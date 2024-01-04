@@ -1,10 +1,10 @@
 import { auth } from "@clerk/nextjs";
-import { NextResponse, NextRequest } from "next/server";
+import { NextResponse, type NextRequest } from "next/server";
 
 import { db } from "@/lib/db";
 
 export async function PATCH(
-  req: NextRequest,
+  _req: NextRequest,
   { params }: { params: { courseId: string; chapterId: string } }
 ) {
   try {
