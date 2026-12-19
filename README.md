@@ -134,8 +134,9 @@ NEXT_PUBLIC_CLERK_SIGN_UP_URL=/sign-up
 NEXT_PUBLIC_CLERK_AFTER_SIGN_IN_URL=/
 NEXT_PUBLIC_CLERK_AFTER_SIGN_UP_URL=/
 
-# aiven database url
-DATABASE_URL="mysql://<username>:<password>@<host>:<port>/learnhub?ssl-mode=REQUIRED"
+# neon database url
+DATABASE_URL="postgresql://<username>:<password>@<host>:<port>/learnhub?sslmode=require"
+DIRECT_URL="postgresql://<username>:<password>@<host>:<port>/learnhub?sslmode=require"
 
 # uploadthing keys
 UPLOADTHING_SECRET=sk_live_xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
@@ -173,12 +174,13 @@ NEXT_PUBLIC_TEACHER_ID=user_xxxxxxxxxxxxxxxxxxxxxxxxx
   NEXT_PUBLIC_CLERK_AFTER_SIGN_UP_URL=/
   ```
 
-6. MySQL DB URI
+6. PostgreSQL DB URI
 
-- Replace `<username>`, `<password>`, `<host>`, and `<port>` in the DATABASE_URL with your Aiven MySQL database credentials.
+- Replace `<username>`, `<password>`, `<host>`, and `<port>` in the DATABASE_URL and DIRECT_URL with your Neon PostgreSQL database credentials.
 
 ```env
-DATABASE_URL="mysql://<username>:<password>@<host>:<port>/learnhub?ssl-mode=REQUIRED"
+DATABASE_URL="postgresql://<username>:<password>@<host>:<port>/learnhub?sslmode=require"
+DIRECT_URL="postgresql://<username>:<password>@<host>:<port>/learnhub?sslmode=require"
 ```
 
 7. Mux Configuration
@@ -245,10 +247,10 @@ UPLOADTHING_APP_ID=XXXXXXXXX
 npx ts-node scripts/seed.ts
 ```
 
-This command uses `npx` to execute the TypeScript file (`scripts/seed.ts`) directly using `ts-node` and writes category data in mysql database.
+This command uses `npx` to execute the TypeScript file (`scripts/seed.ts`) directly using `ts-node` and writes category data in postgresql database.
 
 14. **Verify Data in Database:**
-    Once the script completes, check your MySQL database to ensure that the category data has been successfully seeded.
+    Once the script completes, check your PostgreSQL database to ensure that the category data has been successfully seeded.
 
 15. Now app is fully configured 👍 and you can start using this app using `npm run dev` or `yarn dev`.
 
@@ -274,7 +276,7 @@ If you run into issues during installation or setup:
 
 ## :gear: Tech Stack
 
-[![React JS](https://skillicons.dev/icons?i=react "React JS")](https://react.dev/ "React JS") [![Next JS](https://skillicons.dev/icons?i=next "Next JS")](https://nextjs.org/ "Next JS") [![Typescript](https://skillicons.dev/icons?i=ts "Typescript")](https://www.typescriptlang.org/ "Typescript") [![Tailwind CSS](https://skillicons.dev/icons?i=tailwind "Tailwind CSS")](https://tailwindcss.com/ "Tailwind CSS") [![Vercel](https://skillicons.dev/icons?i=vercel "Vercel")](https://vercel.app/ "Vercel") [![Prisma](https://skillicons.dev/icons?i=prisma "Prisma")](https://prisma.io/ "Prisma") [![MySQL](https://skillicons.dev/icons?i=mysql "MySQL")](https://www.mysql.com/ "MySQL")
+[![React JS](https://skillicons.dev/icons?i=react "React JS")](https://react.dev/ "React JS") [![Next JS](https://skillicons.dev/icons?i=next "Next JS")](https://nextjs.org/ "Next JS") [![Typescript](https://skillicons.dev/icons?i=ts "Typescript")](https://www.typescriptlang.org/ "Typescript") [![Tailwind CSS](https://skillicons.dev/icons?i=tailwind "Tailwind CSS")](https://tailwindcss.com/ "Tailwind CSS") [![Vercel](https://skillicons.dev/icons?i=vercel "Vercel")](https://vercel.app/ "Vercel") [![Prisma](https://skillicons.dev/icons?i=prisma "Prisma")](https://prisma.io/ "Prisma") [![PostgreSQL](https://skillicons.dev/icons?i=postgres "PostgreSQL")](https://postgresql.org "PostgreSQL")
 
 ## :wrench: Stats
 

@@ -5,8 +5,9 @@ export {};
 declare global {
   namespace NodeJS {
     interface ProcessEnv {
-      // aiven database url
+      // neon database url
       DATABASE_URL: string;
+      DIRECT_URL: string;
 
       // uploadthing keys
       UPLOADTHING_SECRET: string;
