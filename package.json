@@ -75,7 +75,7 @@
     "@clerk/nextjs": "^4.31.5",
     "@hello-pangea/dnd": "^16.6.0",
     "@hookform/resolvers": "^3.10.0",
-    "@mux/mux-node": "^7.3.5",
+    "@mux/mux-node": "^15.5.1",
     "@mux/mux-player-react": "^2.9.1",
     "@prisma/client": "^5.7.1",
     "@radix-ui/react-alert-dialog": "^1.2.1",
