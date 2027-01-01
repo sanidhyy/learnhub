@@ -116,7 +116,7 @@
     "@types/node": "^26.6.6",
     "@types/react": "^19.2.14",
     "@types/react-dom": "^19.2.3",
-    "autoprefixer": "^10.4.24",
+    "autoprefixer": "^10.7.1",
     "eslint": "^8",
     "eslint-config-next": "14.0.4",
     "postcss": "^8",
